@@ -4,11 +4,11 @@ A Chrome MV3 extension that runs in your logged-in LinkedIn session, scores comm
 
 A Streamlit fallback ships alongside it with the same scoring + opener pipeline (manual JSON paste flow), in case LinkedIn's DOM drifts between weekend builds.
 
-This is a job-application artifact, not a product. It is the application — sent to Emmett Chen-Ran (CTO) along with a tailored resume in lieu of a cover letter.
+This is a job-application artifact for the Growth/Product Engineer role at Virio, an AI-native B2B service company that runs executive content and warm-outbound motions for vertical-SaaS founders. The full application is the repo, a [90-second Loom walkthrough](https://www.loom.com/share/9da11cbcfb8f4140a48480e4ae4f3f14), and a tailored resume, sent to [Emmett Chen-Ran](https://www.linkedin.com/in/echenran/) (CTO). No cover letter.
 
 ## Why this exists
 
-Eric Lay's [Feb 2026 GTM article](https://www.virio.ai/blog/how-virio-uses-content-gtm-add-1m-arr) names a tension. The best warm outbound happens within hours of engagement. Templates and automation destroy the trust the content built. Both have to be true at once.
+[Eric Lay](https://www.linkedin.com/in/ericlay-virio)'s [Feb 2026 GTM article](https://www.virio.ai/blog/how-virio-uses-content-gtm-add-1m-arr) names a tension. The best warm outbound happens within hours of engagement. Templates and automation destroy the trust the content built. Both have to be true at once.
 
 The article also gives the rules for what good warm outbound looks like:
 
