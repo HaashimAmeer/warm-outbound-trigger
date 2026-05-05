@@ -107,6 +107,7 @@ Expected top 3 on this post: three external commenters who match Virio's ICP (a 
 
 This is a demo. The honest gaps:
 
+- **LinkedIn's User Agreement prohibits automated browsing.** The extension reads profile pages via `chrome.scripting.executeScript` in hidden tabs. That works for a one-off demo on your own account viewing posts you'd see anyway. At meaningful frequency LinkedIn detects the pattern and restricts the account (confirmed first-hand mid-build). Production answer: replace the in-browser profile reads with a sanctioned enrichment API such as Apollo, Clearbit, or LinkedIn Sales Navigator. The pipeline shape stays identical; only the enrichment layer swaps.
 - **API key in extension storage is not safe.** Production: backend proxy. Extension authenticates user, server holds the key, server makes the Anthropic call. Saves the user from extracting `chrome.storage.local` and exfiltrating the key.
 - **Reactor support.** Reactors are usually higher-intent than commenters — same pipeline applies, just a different DOM extractor.
 - **Real-time monitoring.** This is on-demand. Real version: poll team-member posts on a schedule, surface new high-score engagers via push.
