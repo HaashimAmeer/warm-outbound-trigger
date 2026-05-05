@@ -143,4 +143,4 @@ virio-warm-outbound/
 
 ## Status
 
-Built in roughly three hours on 2026-05-04 as a job-application artifact for the Growth/Product Engineer role at Virio. Same day as Emmett's X thread on AI-native service providers.
+Built in roughly three hours on 2026-05-04 as a [job-application artifact](https://www.linkedin.com/posts/echenran_a-college-student-showed-up-to-our-office-activity-7457099232597135360-oli5?utm_source=share&utm_medium=member_desktop&rcm=ACoAACCOuUYBtHtrgFlQVKt0iPIGktgkHjXNEtU) for the Growth/Product Engineer role at Virio.
