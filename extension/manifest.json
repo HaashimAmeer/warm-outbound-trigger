@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Warm Outbound Trigger",
+  "version": "0.1.0",
+  "description": "Score LinkedIn post engagers on Virio ICP fit, rank top 3, draft warm-outbound openers.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/posts/*"],
+      "js": ["extractors.js", "panel.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Warm Outbound Trigger",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["panel.css"],
+      "matches": ["https://www.linkedin.com/*"]
+    }
+  ]
+}

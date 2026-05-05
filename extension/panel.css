@@ -1,0 +1,251 @@
+:host, .panel-root {
+  all: initial;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #e6e8eb;
+}
+
+.panel {
+  position: relative;
+  width: 380px;
+  height: 100vh;
+  background: #14181d;
+  border-left: 1px solid #2a313a;
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid #2a313a;
+  background: #1a1f25;
+}
+
+.panel-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.panel-close {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: #9aa3ad;
+  font-size: 22px;
+  line-height: 1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.panel-close:hover { background: #2a313a; color: #fff; }
+
+.progress-block, .top-block, .error-block {
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.progress-stage {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6ea8ff;
+  margin-bottom: 6px;
+}
+.progress-msg {
+  font-size: 13px;
+  color: #b3bcc6;
+  margin-bottom: 12px;
+}
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #1f262e;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f8eff, #6ea8ff);
+  transition: width 0.3s ease;
+}
+.progress-counts {
+  font-size: 11px;
+  color: #6f7884;
+  margin-top: 6px;
+  text-align: right;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #2a313a;
+  border-top-color: #6ea8ff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #9aa3ad;
+  margin-bottom: 10px;
+}
+
+.card {
+  background: #1a1f25;
+  border: 1px solid #2a313a;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.card-rank {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6ea8ff;
+  background: rgba(110, 168, 255, 0.12);
+  padding: 2px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.card-id { flex: 1; min-width: 0; }
+.card-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6e8eb;
+  text-decoration: none;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card-name:hover { color: #6ea8ff; text-decoration: underline; }
+.card-headline {
+  font-size: 11px;
+  color: #9aa3ad;
+  margin-top: 2px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.card-score {
+  text-align: right;
+  flex-shrink: 0;
+  min-width: 60px;
+}
+.score-composite {
+  font-size: 22px;
+  font-weight: 700;
+  color: #4ade80;
+  line-height: 1;
+}
+.score-sub {
+  font-size: 10px;
+  color: #6f7884;
+  margin-top: 2px;
+}
+
+.card-reason {
+  font-size: 12px;
+  color: #b3bcc6;
+  font-style: italic;
+  margin: 8px 0 12px 0;
+  padding: 8px 10px;
+  border-left: 2px solid #2a313a;
+}
+
+.opener-block {
+  background: #11151a;
+  border: 1px solid #232931;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.opener-text {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #e6e8eb;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary { background: #4f8eff; color: #fff; }
+.btn-primary:hover { background: #6ea8ff; }
+.btn-secondary { background: #2a313a; color: #b3bcc6; }
+.btn-secondary:hover { background: #3a424d; color: #fff; }
+.btn:disabled { opacity: 0.5; cursor: wait; }
+
+.all-scores {
+  margin: 4px 16px 16px 16px;
+  padding: 8px 12px;
+  background: #11151a;
+  border: 1px solid #232931;
+  border-radius: 8px;
+}
+.all-scores-summary {
+  font-size: 12px;
+  color: #9aa3ad;
+  cursor: pointer;
+  outline: none;
+}
+.all-scores-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.all-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #b3bcc6;
+  padding: 3px 0;
+}
+.all-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+  margin-right: 8px;
+}
+
+.error-block { background: #2a1a1a; border-radius: 8px; margin: 16px; padding: 14px; border: 1px solid #5a2e2e; }
+.error-title { font-size: 13px; font-weight: 600; color: #ff8a8a; margin-bottom: 6px; }
+.error-msg { font-size: 12px; color: #d8b3b3; word-break: break-word; }
+
+.empty { font-size: 13px; color: #6f7884; }
